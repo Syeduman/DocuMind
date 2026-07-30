@@ -1,0 +1,34 @@
+Nimbus Robotics — New Employee Onboarding Guide
+
+Welcome to Nimbus Robotics! This guide covers your first two weeks.
+
+Day one: Your manager will meet you at 9:00 AM to walk you through building
+access, your laptop setup, and account provisioning. IT will have your
+laptop imaged with the standard engineering toolkit (VS Code, Docker,
+company VPN client) ready before you arrive.
+
+Week one: You will be paired with an onboarding buddy, a peer from your
+team who is not your manager, for at least your first five working days.
+Your buddy is your default first contact for any "dumb question" — there
+are no dumb questions during onboarding.
+
+Accounts and access: Expect access to email, Slack, and the internal wiki
+within the first hour. Access to production systems is granted only after
+you complete the mandatory security training, usually by day three.
+
+Probationary period: All new hires have a 90-day probationary period. At
+the 30-day and 60-day marks, you will have a short check-in with your
+manager to discuss how things are going. There is no formal review at day
+90; by then you're simply a regular team member.
+
+Equipment: Nimbus Robotics provides a laptop, monitor, keyboard, and mouse
+for every employee. Additional equipment requests (standing desk, second
+monitor, ergonomic accessories) can be submitted through the internal
+equipment request form and are typically approved within a week.
+
+First-week checklist:
+1. Complete HR paperwork in the employee portal.
+2. Finish the mandatory security and code-of-conduct training modules.
+3. Set up two-factor authentication on your company accounts.
+4. Meet your onboarding buddy and schedule a recurring weekly sync.
+5. Attend the Friday all-hands to be introduced to the wider company.

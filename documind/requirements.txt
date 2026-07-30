@@ -1,0 +1,14 @@
+# Core dependencies (installed automatically by `pip install -e .` too).
+# This file exists for people who prefer `pip install -r requirements.txt`.
+scikit-learn>=1.3
+numpy>=1.24
+pypdf>=4.0
+python-dotenv>=1.0
+requests>=2.31
+
+# Optional extras — uncomment what you need, or install via:
+#   pip install documind[neural]   -> semantic embeddings
+#   pip install documind[ui]       -> Streamlit web UI
+#   pip install documind[dev]      -> pytest, ruff
+# sentence-transformers>=2.2
+# streamlit>=1.30
